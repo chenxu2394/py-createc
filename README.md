@@ -1,7 +1,5 @@
 # Py-Createc
 
-![Documentation Status](https://readthedocs.org/projects/py-createc/badge/?version=latest)
-
 This is a Python interface package for the [CreaTec scanning probe microscope (STM)](https://www.createc.de/LT-STMAFM). This package serves two main purposes:
 
 #### 1. **Python Interface for Createc STM**:
